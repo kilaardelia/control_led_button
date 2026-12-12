@@ -3,21 +3,23 @@
 ## Deskripsi
 
 Project Arduino Uno untuk mengontrol
-satu LED menggunakan satu push button.
+dua LED menggunakan dua push button.
 
 ## Hardware
 
 - Arduino Uno
-- 1 LED
-- 1 Push Button
-- 1 Resistor 220 Ohm
+- 2 LED
+- 2 Push Button
+- 2 Resistor 220 Ohm
 - Breadboard
 - Jumper Wire
 
 ## Pin Configuration
 
-- LED: D8
-- Button: D2
+- LED 1: D8
+- Button 1: D2
+- LED 2: D9
+- Button 2: D3
 
 ## Cara Kerja
 
